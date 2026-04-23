@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "assi2 linq": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
